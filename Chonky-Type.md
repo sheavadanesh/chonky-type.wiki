@@ -2,7 +2,7 @@ Chonky Type is a typing game made with pure Vanilla JavaScript. The objective of
 
 # Wireframe
 
-![](/images/ct_wireframe.png)
+![](./public/images/ct_wireframe.png)
 
 # Implementation Timeline
 
