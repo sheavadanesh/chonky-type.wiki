@@ -1,9 +1,5 @@
 Chonky Type is a typing game made with pure Vanilla JavaScript. The objective of the game is to type out words correctly, which allows the cat on screen to eat fish for every word typed. Users eventually win the game when the cat reaches a certain fatness level from eating fish!
 
-# Wireframe
-
-![](./public/images/ct_wireframe.png)
-
 # Implementation Timeline
 
 * **Day 1:** Set up game skeleton and foundation for game screen. Lay out a plan for how to implement HTML Canvas throughout the game. Try to finish game start screen.
